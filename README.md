@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/threatweave-banner.svg" alt="ThreatWeave Animated Banner" width="100%" />
+</div>
+
 # ThreatWeave
 
 <p align="center">
@@ -487,4 +491,4 @@ verify.bat
 - **Dataset Audit Report:** [`docs/DATASET_AUDIT.md`](docs/DATASET_AUDIT.md)
 - **Evidence Traceability Report:** [`docs/PS03_EVIDENCE_TRACE.md`](docs/PS03_EVIDENCE_TRACE.md)
 - **Final Evaluation Scorecard:** [`docs/PS03_FINAL_SCORECARD.md`](docs/PS03_FINAL_SCORECARD.md)
-- **Official GitHub Repository:** [https://github.com/jeromeprince777/Hacknex_PSI03-AI-Powered-Cyber-Threat-Intelligence_Mark-IV-302-.git](https://github.com/jeromeprince777/Hacknex_PSI03-AI-Powered-Cyber-Threat-Intelligence_Mark-IV-302-.git)
+- **Official GitHub Repository:** [https://github.com/jeromeprince777/threatweave.git](https://github.com/jeromeprince777/threatweave.git)
